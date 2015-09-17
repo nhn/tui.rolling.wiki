@@ -2,7 +2,7 @@
 ```html
 ...
 <script type="text/javascript" src="code-snippet.js"></script>
-<script type="text/javascript" src="component-calendar.js"></script>
+<script type="text/javascript" src="component-rolling.js"></script>
 ...
 ```
 
