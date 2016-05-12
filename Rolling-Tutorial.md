@@ -45,7 +45,7 @@ You can create rolling component with next options.
         '<span>Panel 1</span><span>Panel 2</span><span>Panel 3</span><span>Panel 4</span><span>Panel 5</span>'
     ];
 // Create object
-    var rolling1 = new ne.component.Rolling({
+    var rolling1 = new tui.component.Rolling({
         element: document.getElementById('rolling'),
         direction: 'horizontal',
         isVariable: false,
